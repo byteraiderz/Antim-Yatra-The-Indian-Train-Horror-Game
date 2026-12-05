@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/coach_task_interactable.gd" id="1_task"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_task"]
+size = Vector3(1, 1, 1)
+
+[node name="CoachTaskInteractable" type="Area3D" groups=["interactable"]]
+collision_layer = 2
+script = ExtResource("1_task")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_task")
+
+[node name="VisualRoot" type="Node3D" parent="."]

@@ -1,0 +1,203 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/elevation_progress.gd" id="1_elevation"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/logbook.tscn" id="3_logbook"]
+[ext_resource type="PackedScene" path="res://scenes/ending_choice_ui.tscn" id="4_ending_ui"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_unit"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_unit"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="Environment" id="Environment_act3"]
+background_mode = 1
+background_color = Color(0.015, 0.025, 0.09, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.15, 0.22, 0.5, 1)
+ambient_light_energy = 0.36
+fog_enabled = true
+fog_light_color = Color(0.12, 0.18, 0.42, 1)
+fog_density = 0.045
+
+[sub_resource type="StandardMaterial3D" id="Material_stone"]
+albedo_color = Color(0.22, 0.28, 0.38, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Material_summit"]
+albedo_color = Color(0.36, 0.3, 0.25, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="Material_table"]
+albedo_color = Color(0.2, 0.12, 0.08, 1)
+roughness = 0.88
+
+[node name="Act3Summit" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_act3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-36, -25, 0)
+light_color = Color(0.34, 0.46, 0.92, 1)
+light_energy = 0.28
+shadow_enabled = true
+
+[node name="ElevationTrigger" type="Area3D" parent="."]
+position = Vector3(0, 5, -5)
+script = ExtResource("1_elevation")
+world_environment_path = NodePath("../WorldEnvironment")
+directional_light_path = NodePath("../DirectionalLight3D")
+start_elevation = 0.0
+summit_elevation = 9.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ElevationTrigger"]
+scale = Vector3(10, 10, 30)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="StartPlatform" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.2, 4.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StartPlatform"]
+scale = Vector3(4, 0.4, 7)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StartPlatform"]
+scale = Vector3(4, 0.4, 7)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step1" type="StaticBody3D" parent="."]
+position = Vector3(0, 0.8, 2.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step1"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step1"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step2" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.8, 0.2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step2"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step2"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step3" type="StaticBody3D" parent="."]
+position = Vector3(0, 2.8, -1.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step3"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step3"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step4" type="StaticBody3D" parent="."]
+position = Vector3(0, 3.8, -3.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step4"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step4"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step5" type="StaticBody3D" parent="."]
+position = Vector3(0, 4.8, -5.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step5"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step5"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step6" type="StaticBody3D" parent="."]
+position = Vector3(0, 5.8, -7.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step6"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step6"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step7" type="StaticBody3D" parent="."]
+position = Vector3(0, 6.8, -9.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step7"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step7"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step8" type="StaticBody3D" parent="."]
+position = Vector3(0, 7.8, -11.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step8"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step8"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="Step9" type="StaticBody3D" parent="."]
+position = Vector3(0, 8.8, -13.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step9"]
+scale = Vector3(4, 0.4, 2.4)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step9"]
+scale = Vector3(4, 0.4, 2.4)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_stone")
+
+[node name="SummitPlatform" type="StaticBody3D" parent="."]
+position = Vector3(0, 8.8, -16.3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SummitPlatform"]
+scale = Vector3(6, 0.4, 6)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SummitPlatform"]
+scale = Vector3(6, 0.4, 6)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_summit")
+
+[node name="LogbookTable" type="MeshInstance3D" parent="."]
+position = Vector3(0.65, 9.15, -16.3)
+scale = Vector3(1.6, 0.15, 1.2)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_table")
+
+[node name="Logbook" parent="." instance=ExtResource("3_logbook")]
+position = Vector3(0.65, 9.33, -16.3)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector3(0, 0, 5.5)
+
+[node name="EndingChoiceUI" parent="." instance=ExtResource("4_ending_ui")]

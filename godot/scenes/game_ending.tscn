@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_ending.gd" id="1_ending"]
+[ext_resource type="PackedScene" path="res://scenes/ending_choice_ui.tscn" id="2_ending_ui"]
+
+[node name="GameEnding" type="Node"]
+script = ExtResource("1_ending")
+
+[node name="EndingChoiceUI" parent="." instance=ExtResource("2_ending_ui")]

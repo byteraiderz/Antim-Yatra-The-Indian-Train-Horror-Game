@@ -1,0 +1,197 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1795351092
+export_presets.cfg::TextFile::-1::1795351321::0::1::::<><><>0<>0<><>::
+::res://assets/::1795344512
+locked_chime.wav::AudioStreamWAV::7867018125610792394::1795325580::1795325789::1::::<><><>0<>0<>dae00256e0afdaa25dfeaf8af02fcf6d<>res://.godot/imported/locked_chime.wav-6007e104b467edfac9409e87cde1d9b2.sample::
+signal_bell.wav::AudioStreamWAV::481413769199146909::1795326040::1795326576::1::::<><><>0<>0<>d1c60cf0d3d688c2628981fc01fb8388<>res://.godot/imported/signal_bell.wav-83c9ab3d286ffdfb302d6d7233dd3f40.sample::
+::res://assets/audio/::1795344547
+train_running_ambience.mp3::AudioStreamMP3::2361829565478494945::1795344347::1795344547::1::::<><><>0<>0<>7a0cb66db613ff31166c1b5dca6eb309<>res://.godot/imported/train_running_ambience.mp3-333bc139c01782002b121d6cf7ac72b0.mp3str::
+::res://assets/models/::1795346479
+innerscene_bunk_bed.glb::PackedScene::8848865933192715759::1795330763::1795331644::1::::<><><>0<>0<>c353e2308f1cf73fe89bfb2b02362137<>res://.godot/imported/innerscene_bunk_bed.glb-5536dd2a235561627c7ca99e8b9b90f3.scn::uid://bwau3hfuy6bih::::res://assets/models/innerscene_bunk_bed_oak_basecolor.png<>uid://bupl7doir60n6::::res://assets/models/innerscene_bunk_bed_oak_roughness.png<>uid://4lguocn04d6d::::res://assets/models/innerscene_bunk_bed_oak_normal.png<>uid://dslqyld26ono1::::res://assets/models/innerscene_bunk_bed_ivory_basecolor.png<>uid://b40rhjd5fdutx::::res://assets/models/innerscene_bunk_bed_ivory_roughness.png<>uid://da6d80uk7ut5x::::res://assets/models/innerscene_bunk_bed_ivory_normal.png<>uid://riodghs7ycql::::res://assets/models/innerscene_bunk_bed_sage_linen_basecolor.png<>uid://mgsbribi2qre::::res://assets/models/innerscene_bunk_bed_sage_linen_roughness.png<>uid://2hqatfeqacp8::::res://assets/models/innerscene_bunk_bed_sage_linen_normal.png
+innerscene_bunk_bed_ivory_basecolor.png::CompressedTexture2D::8446384306456538026::1795331313::1795331645::1::::<><><>0<>0<>90d92a0c1b4d708e5c3fa646c7fa9744<>res://.godot/imported/innerscene_bunk_bed_ivory_basecolor.png-a61e1ca89501dd7de7cc204428cfd21f.s3tc.ctex::
+innerscene_bunk_bed_ivory_normal.png::CompressedTexture2D::7223500188110085183::1795331312::1795331645::1::::<><><>0<>0<>0a9ef7e4528a9eead4109452627c9b61<>res://.godot/imported/innerscene_bunk_bed_ivory_normal.png-100531014077edf4b5f6afa271c3c903.s3tc.ctex::
+innerscene_bunk_bed_ivory_roughness.png::CompressedTexture2D::4474551761196349397::1795331313::1795331645::1::::<><><>0<>0<>2cace2c6f31c1710941295757268bfc7<>res://.godot/imported/innerscene_bunk_bed_ivory_roughness.png-5acfbf0abc817938d6bf4047962b2b50.s3tc.ctex::
+innerscene_bunk_bed_oak_basecolor.png::CompressedTexture2D::3931839962143953363::1795331311::1795331645::1::::<><><>0<>0<>035d883e5594c68a3542463590c1699a<>res://.godot/imported/innerscene_bunk_bed_oak_basecolor.png-017de0f5665393d9fc35560396346479.s3tc.ctex::
+innerscene_bunk_bed_oak_normal.png::CompressedTexture2D::2058585377674017477::1795331311::1795331645::1::::<><><>0<>0<>71f7a489c631b16120fa1655624751b5<>res://.godot/imported/innerscene_bunk_bed_oak_normal.png-2c0bd0cb9f89c3d05eab91738642fb03.s3tc.ctex::
+innerscene_bunk_bed_oak_roughness.png::CompressedTexture2D::3821888434674794309::1795331312::1795331645::1::::<><><>0<>0<>5e8322befa8835e90eb912c2373cd5ec<>res://.godot/imported/innerscene_bunk_bed_oak_roughness.png-59441485f0cf45e9cee5679738e83538.s3tc.ctex::
+innerscene_bunk_bed_sage_linen_basecolor.png::CompressedTexture2D::1210581085974752243::1795331313::1795331645::1::::<><><>0<>0<>f2617a8f40a5fefd95e2274cdec979f8<>res://.godot/imported/innerscene_bunk_bed_sage_linen_basecolor.png-d170b7ef23d5876c2b71f816b3fa87d5.s3tc.ctex::
+innerscene_bunk_bed_sage_linen_normal.png::CompressedTexture2D::1910521900260356967::1795331313::1795331645::1::::<><><>0<>0<>1f349ccf93d078729c7008177a232262<>res://.godot/imported/innerscene_bunk_bed_sage_linen_normal.png-b8fd97a68d96a2c3a29828af0dfa9d45.s3tc.ctex::
+innerscene_bunk_bed_sage_linen_roughness.png::CompressedTexture2D::855747987157042686::1795331313::1795331645::1::::<><><>0<>0<>3916fb06d0bc81f9b954036827edde4e<>res://.godot/imported/innerscene_bunk_bed_sage_linen_roughness.png-cbf1aa6113c439a8b08b82deaffe5cb9.s3tc.ctex::
+regional_train_coach.glb::PackedScene::7392990551712474656::1795328966::1795329168::1::::<><><>0<>0<>6088fe6fec7746399a8b1011cbaa0448<>res://.godot/imported/regional_train_coach.glb-1cce5084cf0c6ce94e2e49ad947570c9.scn::uid://dgfwbfg4y80vr::::res://assets/models/regional_train_coach_black_iron_rail_2k.png<>uid://de56506qvtx2k::::res://assets/models/regional_train_coach_polished_steel_rail_2k.png<>uid://b7boqnkjhxwv2::::res://assets/models/regional_train_coach_white_paint_rail_2k.png<>uid://gxcn3tnaamto::::res://assets/models/regional_train_coach_aluminium_rail_2k.png<>uid://d1aj28v5hv30v::::res://assets/models/regional_train_coach_glass_rail_2k.png<>uid://3yv78kbqp7wx::::res://assets/models/regional_train_coach_gelcoat_navy_rail_2k.png<>uid://vb7ujpb1agp::::res://assets/models/regional_train_coach_blue_paint_rail_2k.png<>uid://d0s5kylksiob8::::res://assets/models/regional_train_coach_leather_black_rail_2k.png
+regional_train_coach_aluminium_rail_2k.png::CompressedTexture2D::468759900073628708::1795329162::1795330084::1::::<><><>0<>0<>909f5501a00a0cba5a2c4b96b3bb0e01<>res://.godot/imported/regional_train_coach_aluminium_rail_2k.png-77da5eefc8ca00f4d5357a04df69fd67.s3tc.ctex::
+regional_train_coach_black_iron_rail_2k.png::CompressedTexture2D::7592054834549166695::1795329160::1795330084::1::::<><><>0<>0<>b2ef7643d1a27b8797f6a473344bc65a<>res://.godot/imported/regional_train_coach_black_iron_rail_2k.png-828242c0c28d33b52d5906edb25e84b3.s3tc.ctex::
+regional_train_coach_blue_paint_rail_2k.png::CompressedTexture2D::43470860287110875::1795329163::1795330084::1::::<><><>0<>0<>717582bcec276f14340e85d64d9f1657<>res://.godot/imported/regional_train_coach_blue_paint_rail_2k.png-510407dabe2e34b91876d60ab299a0c2.s3tc.ctex::
+regional_train_coach_gelcoat_navy_rail_2k.png::CompressedTexture2D::2016166639001436827::1795329163::1795330084::1::::<><><>0<>0<>f5208e2bb7ff1d3505e772d095ab9cbb<>res://.godot/imported/regional_train_coach_gelcoat_navy_rail_2k.png-ee8eb0c2a834f66edb568b50d85fdd30.s3tc.ctex::
+regional_train_coach_glass_rail_2k.png::CompressedTexture2D::8984768422123198703::1795329162::1795330084::1::::<><><>0<>0<>e52a3efe4d0eded6daa6dc7e70a5c7ec<>res://.godot/imported/regional_train_coach_glass_rail_2k.png-42234b482c95fe96d05e309f3674d24e.s3tc.ctex::
+regional_train_coach_leather_black_rail_2k.png::CompressedTexture2D::8952982587357222619::1795329164::1795330084::1::::<><><>0<>0<>752ea98a662d35056ad7248d3b36ae09<>res://.godot/imported/regional_train_coach_leather_black_rail_2k.png-ad5522c0781d1300022512c47460c8a4.s3tc.ctex::
+regional_train_coach_polished_steel_rail_2k.png::CompressedTexture2D::7503885920574627876::1795329161::1795330084::1::::<><><>0<>0<>05b2464f54590fbf7870831919755609<>res://.godot/imported/regional_train_coach_polished_steel_rail_2k.png-f261af7f29239ec10f39ae60d63a67d2.s3tc.ctex::
+regional_train_coach_white_paint_rail_2k.png::CompressedTexture2D::4635407367136205317::1795329161::1795330084::1::::<><><>0<>0<>682a396d4e56cd2ec1d931910306de58<>res://.godot/imported/regional_train_coach_white_paint_rail_2k.png-e560550fcd63d052240df4da797ffe89.s3tc.ctex::
+::res://assets/models/indian_train_coach/::1795335050
+Train_Prefab (1) Variant.fbx::PackedScene::4637722017456877290::1795334923::1795334995::1::::<><><>0<>0<>6c28cd41a94106c97a8a030a06671bef<>res://.godot/imported/Train_Prefab (1) Variant.fbx-285f32506b69a9b05fc253d721217f3f.scn::
+::res://assets/models/indian_train_coach/hiding/::1795335050
+::res://assets/models/indian_train_coach/hiding/moels/::1795335050
+::res://assets/models/indian_train_coach/hiding/moels/Texturesd/::1795335647
+train unwrap final2_bathroom_AlbedoTransparency.png::CompressedTexture2D::7905745167412271135::1795335137::1795335147::1::::<><><>0<>0<>6f95f9f9fb725fb1cd9eb3ed0fca3d98<>res://.godot/imported/train unwrap final2_bathroom_AlbedoTransparency.png-59b3a63542f3e3b8afcd00f5689681c3.ctex::
+train unwrap final2_bathroom_Normal.png::CompressedTexture2D::3380788178961927233::1795334923::1795335647::1::::<><><>0<>0<>2e7e354b30b2a1b74f41258ee45eeea2<>res://.godot/imported/train unwrap final2_bathroom_Normal.png-85b5286d9fe8077e735d6df6aac12afa.ctex::
+train unwrap final2_Gates_AlbedoTransparency.png::CompressedTexture2D::9047958008352163115::1795335065::1795335105::1::::<><><>0<>0<>113358a42707ca91b844cf9186eca7b2<>res://.godot/imported/train unwrap final2_Gates_AlbedoTransparency.png-67610ddedf324581e0e4dcc20cab6be0.ctex::
+train unwrap final2_Gates_Emission.png::CompressedTexture2D::8122163417142710244::1795335065::1795335102::1::::<><><>0<>0<>d4079cd5f3cb78db4b1017d49d17f623<>res://.godot/imported/train unwrap final2_Gates_Emission.png-3917873889eb0f2f55ebdc4d577929a5.ctex::
+train unwrap final2_Gates_Normal.png::CompressedTexture2D::6362099894939705199::1795335076::1795335106::1::::<><><>0<>0<>610c87e0a33c67121e076c6560190e32<>res://.godot/imported/train unwrap final2_Gates_Normal.png-820cc9359e265655e28e7a3e4a866a34.ctex::
+train unwrap final2_Inside_AlbedoTransparency.png::CompressedTexture2D::6043275048017743204::1795335054::1795335106::1::::<><><>0<>0<>8de246ee0b7da9611b3c2f73c7f0d59b<>res://.godot/imported/train unwrap final2_Inside_AlbedoTransparency.png-dbdd578555e95d27c57676e98e8dca86.ctex::
+train unwrap final2_Inside_Normal.png::CompressedTexture2D::1679215777154915654::1795335062::1795335106::1::::<><><>0<>0<>5409b1b5b053dcfc2e1f7dc89e19a6a4<>res://.godot/imported/train unwrap final2_Inside_Normal.png-e1d74853cbc7233ee2feac01dcf1f5da.ctex::
+train unwrap final2_Metal_AlbedoTransparency.png::CompressedTexture2D::8686367324148812785::1795335093::1795335111::1::::<><><>0<>0<>b691b329598bf063790d31a0e63dd6f8<>res://.godot/imported/train unwrap final2_Metal_AlbedoTransparency.png-688ccf8dcf01d4a6cdf05c68e0588281.ctex::
+train unwrap final2_Metal_Normal.png::CompressedTexture2D::5143328421018326107::1795334923::1795335647::1::::<><><>0<>0<>dd1542c6a2ae19d0d93448a1885a7720<>res://.godot/imported/train unwrap final2_Metal_Normal.png-61df4eef6f43b8dad04d9df9d3300428.ctex::
+train unwrap final2_Outergate_AlbedoTransparency.png::CompressedTexture2D::9059422261865751755::1795335078::1795335109::1::::<><><>0<>0<>8f6382f15b6c8540186458ee5fa09698<>res://.godot/imported/train unwrap final2_Outergate_AlbedoTransparency.png-adb4d114d2e9ab2fa29ed231d3ff19ac.ctex::
+train unwrap final2_Outergate_Emission.png::CompressedTexture2D::4161130075643540935::1795335078::1795335107::1::::<><><>0<>0<>1ad13b5850e84f72d218949605873624<>res://.godot/imported/train unwrap final2_Outergate_Emission.png-5c4058b31e40c47976e4af49a67e57c7.ctex::
+train unwrap final2_Outergate_Normal.png::CompressedTexture2D::1780462947603658737::1795335089::1795335111::1::::<><><>0<>0<>4798e8cd857d697b18d6c4cf4c1b6cfa<>res://.godot/imported/train unwrap final2_Outergate_Normal.png-69057b74f34b97e4f0fbf029119906b1.ctex::
+train unwrap final2_Seats.001_AlbedoTransparency.png::CompressedTexture2D::6696581491910730359::1795335114::1795335147::1::::<><><>0<>0<>538d47fd91fe4b82e803139e58380d44<>res://.godot/imported/train unwrap final2_Seats.001_AlbedoTransparency.png-e1bf3140dfcd39f5720a84940ee66eba.ctex::
+train unwrap final2_Seats.001_Normal.png::CompressedTexture2D::4044296712036788852::1795335118::1795335146::1::::<><><>0<>0<>2bb9bc8c0bc4dd8cd2ce6b3f6e0d3089<>res://.godot/imported/train unwrap final2_Seats.001_Normal.png-5a9b3cf9fd5d1bb3c8f9157b9c13913b.ctex::
+train unwrap final2_Wall_AlbedoTransparency.png::CompressedTexture2D::948154364774432794::1795335122::1795335147::1::::<><><>0<>0<>70c7a52d2d53376d7cf87df939d65a86<>res://.godot/imported/train unwrap final2_Wall_AlbedoTransparency.png-7c2cdd89282dfafb42874697656dac29.ctex::
+train unwrap final2_Wall_Normal.png::CompressedTexture2D::2797487622460164833::1795335135::1795335147::1::::<><><>0<>0<>c377a64ece6c671ce1e425595f75b126<>res://.godot/imported/train unwrap final2_Wall_Normal.png-92674b22ae0386f9bfb5f22b2a8cd821.ctex::
+::res://assets/models/indian_train_coach/textures/::1795334995
+bathroom_albedo.jpg::CompressedTexture2D::3443223691846266773::1795334923::1795334988::1::::<><><>0<>0<>f08e292887b2f28d11d0c3d7c3738bfd<>res://.godot/imported/bathroom_albedo.jpg-538c6447f3177e65201554a7c4537d7f.ctex::
+bathroom_AO.jpg::CompressedTexture2D::2350665519313702715::1795334923::1795334986::1::::<><><>0<>0<>13f8d34deafed547e9c46dd18b34cc82<>res://.godot/imported/bathroom_AO.jpg-3fac993324eb10a0f10863e8a6b2633c.ctex::
+bathroom_metallic.jpg::CompressedTexture2D::990167334913000078::1795334923::1795334986::1::::<><><>0<>0<>be784fb964b90ded49c4cbd9891e2f31<>res://.godot/imported/bathroom_metallic.jpg-fbf8c1ab282555aaea862b46a89657b9.ctex::
+bathroom_normal.png::CompressedTexture2D::1964106548434238284::1795334923::1795334989::1::::<><><>0<>0<>2271d684d9424ab0bd483f37783a397f<>res://.godot/imported/bathroom_normal.png-56ff34f7bdeac8ab12ed9e55d364cc76.ctex::
+bathroom_roughness.jpg::CompressedTexture2D::8508869641443128171::1795334923::1795334989::1::::<><><>0<>0<>7003be75c69212d0c2c1ddada90b66b4<>res://.godot/imported/bathroom_roughness.jpg-37ea4941907237e218cb4f9b97f8300f.ctex::
+Gates_albedo.jpg::CompressedTexture2D::1675618958435116258::1795334923::1795334990::1::::<><><>0<>0<>e1a905f1609134154b85c99fbfe02a8f<>res://.godot/imported/Gates_albedo.jpg-d028484724e86cda43afbc4b44f0ea24.ctex::
+Gates_AO.jpg::CompressedTexture2D::213363648883075265::1795334923::1795334988::1::::<><><>0<>0<>66bf56048bc71f2b84c9e6dd78af322d<>res://.godot/imported/Gates_AO.jpg-7ad30853bd39617468dd2441ad4249ef.ctex::
+Gates_emissive.jpg::CompressedTexture2D::6525741681611563661::1795334923::1795334988::1::::<><><>0<>0<>6fcb0351b737a50492487996a73a89fd<>res://.godot/imported/Gates_emissive.jpg-469e47a2a1fe77a17a443ddd65eb3ad3.ctex::
+Gates_metallic.jpg::CompressedTexture2D::133365978334605649::1795334923::1795334990::1::::<><><>0<>0<>32fc34de30732cad7d9580d7dd0e6f89<>res://.godot/imported/Gates_metallic.jpg-c399bed0150a3835043dc95a90a26cc8.ctex::
+Gates_normal.png::CompressedTexture2D::2713354712125634677::1795334923::1795334993::1::::<><><>0<>0<>743530e93464ce31249fc8e3f29a53c6<>res://.godot/imported/Gates_normal.png-3233a0002e7a061ea934b42f47826d68.ctex::
+Gates_roughness.jpg::CompressedTexture2D::7058303740434591361::1795334923::1795334990::1::::<><><>0<>0<>b9e00559bd2d1b052fba97030dcb6575<>res://.godot/imported/Gates_roughness.jpg-ac2f277125902f70a8120e00bfd50310.ctex::
+Inside_albedo.jpg::CompressedTexture2D::994932710237991843::1795334923::1795334993::1::::<><><>0<>0<>2ead81b2df00a1baca3d668848bf56db<>res://.godot/imported/Inside_albedo.jpg-694bf9f28066341cbf2b32423e4f6098.ctex::
+Inside_AO.jpg::CompressedTexture2D::3427069823371732479::1795334923::1795334991::1::::<><><>0<>0<>7ec242b33e35c11f65230d24fb1cd02c<>res://.godot/imported/Inside_AO.jpg-9b457322679423f5275ad8dad893c9c0.ctex::
+Inside_metallic.jpg::CompressedTexture2D::8737520315204272488::1795334923::1795334992::1::::<><><>0<>0<>a360c46e0639685e2ae4d105942830a5<>res://.godot/imported/Inside_metallic.jpg-ec971756e2b7697ac32a41f89d53b043.ctex::
+Inside_normal.png::CompressedTexture2D::3667143314171940857::1795334923::1795334994::1::::<><><>0<>0<>bdb53fa2fa1187b5a1a6cf827e28ae36<>res://.godot/imported/Inside_normal.png-9848567e8a1bb30fc06fb733412ef185.ctex::
+Inside_roughness.jpg::CompressedTexture2D::2285671312114252460::1795334923::1795334992::1::::<><><>0<>0<>3d75e925f0c259498db88b229ce8cf3c<>res://.godot/imported/Inside_roughness.jpg-ae35f8277309a95046b8f89a72670537.ctex::
+Metal_albedo.jpg::CompressedTexture2D::1296937015528061985::1795334923::1795334995::1::::<><><>0<>0<>96bfe72a342f86b3af4b5f4594f779b1<>res://.godot/imported/Metal_albedo.jpg-5beef9494b632f97ba8ee6c63d82167d.ctex::
+Metal_AO.jpg::CompressedTexture2D::8104938890606017096::1795334923::1795334994::1::::<><><>0<>0<>ea2010db6ddafe03264af44dd62ec2ed<>res://.godot/imported/Metal_AO.jpg-ac32d0d89ccf12e8598167fe5e8f30e4.ctex::
+Metal_metallic.jpg::CompressedTexture2D::3361500809133315866::1795334923::1795334994::1::::<><><>0<>0<>5173363c91b1b7344e39a63c01677625<>res://.godot/imported/Metal_metallic.jpg-5d393b5f450fb993fa0ec882358e1c4c.ctex::
+Metal_normal.png::CompressedTexture2D::5041743872227193872::1795334923::1795334982::1::::<><><>0<>0<>7ec1ebe898beac237c353b9230933886<>res://.godot/imported/Metal_normal.png-67af3ac8308a4961f107c8f661ebcea0.ctex::
+Metal_roughness.jpg::CompressedTexture2D::5921522250221633509::1795334923::1795334980::1::::<><><>0<>0<>f90b43e2a60e8a00c192adb3ea31ee88<>res://.godot/imported/Metal_roughness.jpg-e750b1bdc4e28a218fe919baf481679e.ctex::
+Outergate_albedo.jpg::CompressedTexture2D::282392966494311723::1795334923::1795334981::1::::<><><>0<>0<>9eca53dfea5db7d8333911bc6e4282fb<>res://.godot/imported/Outergate_albedo.jpg-6ab08ccacdb99c2f30cdfb49e9605303.ctex::
+Outergate_AO.jpg::CompressedTexture2D::8722088817825592455::1795334923::1795334979::1::::<><><>0<>0<>b8b4dcb4454809f1604afcf6dc04f8b1<>res://.godot/imported/Outergate_AO.jpg-cbe621b39465bf39934913ee5b0b0ded.ctex::
+Outergate_emissive.jpg::CompressedTexture2D::9200695758777311732::1795334923::1795334978::1::::<><><>0<>0<>bfd5d303b10d59c4544fd008c60a96c3<>res://.godot/imported/Outergate_emissive.jpg-33615b55b4048ea2d032c813daec3486.ctex::
+Outergate_metallic.jpg::CompressedTexture2D::6164459207195437982::1795334923::1795334980::1::::<><><>0<>0<>56d000524823014b00a58b9be0f144a2<>res://.godot/imported/Outergate_metallic.jpg-6beb0ad07876362419c422bed3135fae.ctex::
+Outergate_normal.png::CompressedTexture2D::7505208887834119607::1795334923::1795334981::1::::<><><>0<>0<>7f0b5d6122ec3301e6292ed85d48c127<>res://.godot/imported/Outergate_normal.png-b7f554073bbdd824f22dd7db36b386db.ctex::
+Outergate_roughness.jpg::CompressedTexture2D::8398847694028096235::1795334923::1795334981::1::::<><><>0<>0<>46343603c659c870e5ddaaa39a5c1441<>res://.godot/imported/Outergate_roughness.jpg-06bae77420f2b69d4b9f567784dc1abe.ctex::
+Seats.001_albedo.jpg::CompressedTexture2D::8581067702153450497::1795334923::1795334984::1::::<><><>0<>0<>5631dc878ee8dd29e6d336485f0377da<>res://.godot/imported/Seats.001_albedo.jpg-6d1e1236e1ad9764e8080ef776184ca5.ctex::
+Seats.001_AO.jpg::CompressedTexture2D::3075050029461294676::1795334923::1795334982::1::::<><><>0<>0<>dd145cb154fc9582f557becc4a1a2cc8<>res://.godot/imported/Seats.001_AO.jpg-e0298a84ad11e88a4d757b0c261d1fe1.ctex::
+Seats.001_metallic.jpg::CompressedTexture2D::728351220655551945::1795334923::1795334981::1::::<><><>0<>0<>44cf624a4385b398378f5392ad15d298<>res://.godot/imported/Seats.001_metallic.jpg-b58714ecab22daea190b569a2108533f.ctex::
+Seats.001_normal.png::CompressedTexture2D::8127599447115493536::1795334923::1795334984::1::::<><><>0<>0<>9ecccec6da5214a67cb41f5f5a19668d<>res://.godot/imported/Seats.001_normal.png-54c66f21868531d3344fba0aa18bed2c.ctex::
+Seats.001_roughness.jpg::CompressedTexture2D::6569269517933770762::1795334923::1795334984::1::::<><><>0<>0<>969b498e4b4c7a8224d03e5ea4e5797f<>res://.godot/imported/Seats.001_roughness.jpg-004c9265044d08b0430c92e7700d3d18.ctex::
+Wall_albedo.jpg::CompressedTexture2D::6276598520941601641::1795334923::1795334984::1::::<><><>0<>0<>e1f7bf550c6ceb362c68ca75bef8bd51<>res://.godot/imported/Wall_albedo.jpg-07f429906150b6e2058c9aabd328e005.ctex::
+Wall_AO.jpg::CompressedTexture2D::3050247248052560770::1795334923::1795334984::1::::<><><>0<>0<>1278ffbb92d6b9666a850b1c6f2a8ac7<>res://.godot/imported/Wall_AO.jpg-bded6bdcdebe2cd9e7e228c0075b6d5b.ctex::
+Wall_metallic.jpg::CompressedTexture2D::3705753420119620126::1795334923::1795334985::1::::<><><>0<>0<>b83b64b5eac0222c01c1f3bf79c70668<>res://.godot/imported/Wall_metallic.jpg-4dd9b5974b5d9547861ddbf682b0483e.ctex::
+Wall_normal.png::CompressedTexture2D::2073069547873225856::1795334923::1795334987::1::::<><><>0<>0<>f9058007ab6edcd701a98253b3d9f236<>res://.godot/imported/Wall_normal.png-2db6bbd6555d9260e6297ab766806f7a.ctex::
+Wall_roughness.jpg::CompressedTexture2D::4434789513116607230::1795334923::1795334985::1::::<><><>0<>0<>d2f10817674aa6ec528731cc2c81f920<>res://.godot/imported/Wall_roughness.jpg-ea058de69688d4fafccbc56c7b1ae2c2.ctex::
+::res://assets/models/industrial_lever/::1795346479
+::res://assets/models/industrial_lever/source/::1795346794
+Lever.glb::PackedScene::1439022296058625894::1794305294::1795346521::1::::<><><>0<>0<>5bedb50f87ea4129de649d2e56bf0c35<>res://.godot/imported/Lever.glb-5e3734b39bef0898b440bcab61f4a5b4.scn::
+Lever_GLB_Color_00.png::CompressedTexture2D::7165410866345888842::1795346518::1795346794::1::::<><><>0<>0<>f0d26339819e53b470ca07634507f4aa<>res://.godot/imported/Lever_GLB_Color_00.png-17f6d66a32447c4a0a2d710cff0d4a7f.s3tc.ctex::
+Lever_GLB_Color_01.png::CompressedTexture2D::1175510510109428730::1795346518::1795346794::1::::<><><>0<>0<>da8ba6299303a15e7ab7d4be1f73639f<>res://.godot/imported/Lever_GLB_Color_01.png-52eeab11d5c84b4bf849e9b0a2a06a9c.s3tc.ctex::
+Lever_GLB_Color_02.png::CompressedTexture2D::6781230533097139830::1795346519::1795346794::1::::<><><>0<>0<>78d8e871afc6c8c17b73e7acd1874306<>res://.godot/imported/Lever_GLB_Color_02.png-e7da0c8f8f58351ecb372ba432a75fa0.s3tc.ctex::
+Lever_GLB_Color_03.png::CompressedTexture2D::4943178053998489290::1795346519::1795346794::1::::<><><>0<>0<>a8fa163c8943c4b299f36208742dabb9<>res://.godot/imported/Lever_GLB_Color_03.png-13ec5b32dda24f7a51dcd741259fc318.s3tc.ctex::
+Lever_GLB_Color_04.png::CompressedTexture2D::3062638715786367373::1795346519::1795346794::1::::<><><>0<>0<>59ee84c44cb670ca5910e75545d22d22<>res://.godot/imported/Lever_GLB_Color_04.png-0db2418dc5adb2fd5bccf9f345ab046c.s3tc.ctex::
+Lever_GLB_Color_05.png::CompressedTexture2D::2038278429283136648::1795346520::1795346794::1::::<><><>0<>0<>a33e33f1b9c86239605531041c6d27b0<>res://.godot/imported/Lever_GLB_Color_05.png-a1d8c7c2dc6dbb07eae4a07d3ae1d491.s3tc.ctex::
+Lever_GLB_Color_06.png::CompressedTexture2D::7310319665025033874::1795346521::1795346794::1::::<><><>0<>0<>724d16fe518cc7f763d949750ed63ff6<>res://.godot/imported/Lever_GLB_Color_06.png-b52fd274ad8d15719e5affd451f3088c.s3tc.ctex::
+Lever_GLB_Color_07.png::CompressedTexture2D::961647630571919680::1795346521::1795346794::1::::<><><>0<>0<>855269688804c81864473282972f02a7<>res://.godot/imported/Lever_GLB_Color_07.png-7cec60d2a6ee55db33e53bed8a4e7981.s3tc.ctex::
+Lever_GLB_Color_08.png::CompressedTexture2D::5502895720717909876::1795346520::1795346794::1::::<><><>0<>0<>cf0e8a312cf90e0e30b4d83ecf037306<>res://.godot/imported/Lever_GLB_Color_08.png-b79be05b393659e6c25d459ed0aa1a7a.s3tc.ctex::
+Lever_GLB_Color_09.png::CompressedTexture2D::1077461846684518408::1795346520::1795346794::1::::<><><>0<>0<>a6b1c2b942ce622ea2dcc2d8261dc1d0<>res://.godot/imported/Lever_GLB_Color_09.png-228330f0714540b8525f2f44d68250b3.s3tc.ctex::
+Lever_GLB_Normal_00.png::CompressedTexture2D::3924134265284828789::1795346517::1795346794::1::::<><><>0<>0<>3440b63dd1d6a2837724a97e44a53d4b<>res://.godot/imported/Lever_GLB_Normal_00.png-370295acd3b5614c8c384e4739a04fa6.s3tc.ctex::
+Lever_GLB_Normal_01.png::CompressedTexture2D::2688505503256639679::1795346518::1795346794::1::::<><><>0<>0<>92335ddaf9283c03a8df0090825a6fac<>res://.godot/imported/Lever_GLB_Normal_01.png-19c7fa349ec67aa361f792f81e80d5bc.s3tc.ctex::
+Lever_GLB_Normal_02.png::CompressedTexture2D::7774573271086643806::1795346519::1795346793::1::::<><><>0<>0<>8c2cdbc84812de5758abb84f2dbb6acc<>res://.godot/imported/Lever_GLB_Normal_02.png-47fe35a7e166f5eed78b6d596fb4cbfe.s3tc.ctex::
+Lever_GLB_Normal_03.png::CompressedTexture2D::3690979065994309553::1795346519::1795346794::1::::<><><>0<>0<>0f3943114a3f06de8157f8406b3dca4c<>res://.godot/imported/Lever_GLB_Normal_03.png-6339ec8fb763d0d3c3cfcac81ebf00e7.s3tc.ctex::
+Lever_GLB_Normal_04.png::CompressedTexture2D::7622754857858807605::1795346519::1795346794::1::::<><><>0<>0<>5bc6e35c1131319ea06ff14cb2a9b122<>res://.godot/imported/Lever_GLB_Normal_04.png-826af09582d1d512f667558606e6a642.s3tc.ctex::
+Lever_GLB_Normal_05.png::CompressedTexture2D::6351043331001592937::1795346520::1795346794::1::::<><><>0<>0<>1412f0023f255b132259e52485f1b8e7<>res://.godot/imported/Lever_GLB_Normal_05.png-9a0a68f07d20d547a058e4bef7674f75.s3tc.ctex::
+Lever_GLB_Normal_06.png::CompressedTexture2D::6996090065903725451::1795346521::1795346794::1::::<><><>0<>0<>9c38aa4a14876f1185a1a5c1ad2c2e75<>res://.godot/imported/Lever_GLB_Normal_06.png-2a2672f00b181f622f90bdd02d647ba3.s3tc.ctex::
+Lever_GLB_Normal_07.png::CompressedTexture2D::7654739159823862437::1795346521::1795346794::1::::<><><>0<>0<>7d6c9a064bc0f47f62a20f40a00f639d<>res://.godot/imported/Lever_GLB_Normal_07.png-c6590dcf707aab3ec608f5d4e861dd80.s3tc.ctex::
+Lever_GLB_Normal_08.png::CompressedTexture2D::3167126181931222937::1795346519::1795346794::1::::<><><>0<>0<>6fb64a579ea0eed925e650043b90d791<>res://.godot/imported/Lever_GLB_Normal_08.png-e4178508669fd0182f134784edb559b0.s3tc.ctex::
+Lever_GLB_Normal_09.png::CompressedTexture2D::1167144551053010005::1795346520::1795346794::1::::<><><>0<>0<>0bd138516dd0909d83ca9e6313593697<>res://.godot/imported/Lever_GLB_Normal_09.png-07be69ce6f0941610101ad9c886653f9.s3tc.ctex::
+::res://assets/models/industrial_lever/textures/::1795346517
+GLB_Color_00_1.png::CompressedTexture2D::7059039652662079404::1794305300::1795346517::1::::<><><>0<>0<>33a38add751eaadf737ab4665203b4b9<>res://.godot/imported/GLB_Color_00_1.png-26ae93ecf237a1538c72649c5fddd2a0.ctex::
+GLB_Color_01_3.png::CompressedTexture2D::215339381627915115::1794305300::1795346517::1::::<><><>0<>0<>20e15d596d286a5132b3763635611f36<>res://.godot/imported/GLB_Color_01_3.png-66873ef03b4c30f47266486c8e0b52df.ctex::
+GLB_Color_02_5.png::CompressedTexture2D::580218583382670217::1794305300::1795346517::1::::<><><>0<>0<>9933a53a9a2a0d4844f4a245f2e4cb97<>res://.godot/imported/GLB_Color_02_5.png-90a9bfb9cfc989dc18b746b73ee94c97.ctex::
+GLB_Color_03_7.png::CompressedTexture2D::1277050539952786328::1794305300::1795346517::1::::<><><>0<>0<>33f4c7aec237d998a752cd477a948d94<>res://.godot/imported/GLB_Color_03_7.png-9a582e8c3304d6a868b6d417a9009ec9.ctex::
+GLB_Color_04_9.png::CompressedTexture2D::8724172495474697316::1794305300::1795346517::1::::<><><>0<>0<>3b45e38b51b1abc4a9e33abd0592915e<>res://.godot/imported/GLB_Color_04_9.png-17b004908385be48d0d2e5c6ce0cc1bc.ctex::
+GLB_Color_05_15.png::CompressedTexture2D::874007717340821323::1794305300::1795346517::1::::<><><>0<>0<>0e0357d80a04daa89b30e113d989c70d<>res://.godot/imported/GLB_Color_05_15.png-81481a231930e143d97fd27bca1bd273.ctex::
+GLB_Color_06_17.png::CompressedTexture2D::950917545326873634::1794305300::1795346516::1::::<><><>0<>0<>f33998215473eba742c4f2d641cb3674<>res://.godot/imported/GLB_Color_06_17.png-07ff9376d7d18ea8db59f66a13027d72.ctex::
+GLB_Color_07_19.png::CompressedTexture2D::1075566207645136050::1794305300::1795346516::1::::<><><>0<>0<>23273f3850d951d2a889ee862c442dbc<>res://.godot/imported/GLB_Color_07_19.png-f0943985749cda6238284d291019a522.ctex::
+GLB_Color_08_11.png::CompressedTexture2D::5453751831774993117::1794305300::1795346516::1::::<><><>0<>0<>4e5dfb8888015e2c97aa3932bcb8ae6e<>res://.godot/imported/GLB_Color_08_11.png-6fd660de5f6e8269e5a28ec1eadeab30.ctex::
+GLB_Color_09_13.png::CompressedTexture2D::8334570513457044069::1794305300::1795346516::1::::<><><>0<>0<>7b1ab0a7324303366f7fdd47b6f77eea<>res://.godot/imported/GLB_Color_09_13.png-8da950c33dc546787fd74a42c2cfd3b5.ctex::
+GLB_Normal_00_0.png::CompressedTexture2D::3347254411949466258::1794305300::1795346516::1::::<><><>0<>0<>64ed9e71eacab5a3ed566834d63e0d69<>res://.godot/imported/GLB_Normal_00_0.png-e6cf0a8db7843e31d6a11bfb19d1af76.ctex::
+GLB_Normal_01_2.png::CompressedTexture2D::5061679866781449285::1794305300::1795346516::1::::<><><>0<>0<>5a918342a68e46136dfddace99d396cd<>res://.godot/imported/GLB_Normal_01_2.png-d5fb142a383eb30446f33e399484514f.ctex::
+GLB_Normal_02_4.png::CompressedTexture2D::2928573176828803925::1794305300::1795346516::1::::<><><>0<>0<>77dfe54c75c40775ba5763e27ee7ca51<>res://.godot/imported/GLB_Normal_02_4.png-aabce0a4da486701558d4530def6ee62.ctex::
+GLB_Normal_03_6.png::CompressedTexture2D::8543622453404317334::1794305300::1795346516::1::::<><><>0<>0<>3ccc1ac133a5eaa8b4af790cfdc4982f<>res://.godot/imported/GLB_Normal_03_6.png-c8316558562c7b64510f27ee9f708c20.ctex::
+GLB_Normal_04_8.png::CompressedTexture2D::1333856780582036918::1794305300::1795346516::1::::<><><>0<>0<>3589b900efdd3eaa0721a6778185cc3a<>res://.godot/imported/GLB_Normal_04_8.png-3d54e163c230c1a2e8e103f867376dba.ctex::
+GLB_Normal_05_14.png::CompressedTexture2D::4171755339792622877::1794305300::1795346516::1::::<><><>0<>0<>4a3f0580a2c6f39a9679b67be6bacf82<>res://.godot/imported/GLB_Normal_05_14.png-160c7285a589a6c0f8fbdc0e27327150.ctex::
+GLB_Normal_06_16.png::CompressedTexture2D::6662166289406745936::1794305300::1795346516::1::::<><><>0<>0<>69f42b43dbbd0ea14e22b6e0c4c087b6<>res://.godot/imported/GLB_Normal_06_16.png-9f04fe580bf7e562983f4230be2c7084.ctex::
+GLB_Normal_07_18.png::CompressedTexture2D::1393050365976887551::1794305300::1795346516::1::::<><><>0<>0<>41909ac8b3151eb05cf046409d4cf54d<>res://.godot/imported/GLB_Normal_07_18.png-ca2c4032ac687cdf4e5fa102207cb797.ctex::
+GLB_Normal_08_10.png::CompressedTexture2D::4396825727960681820::1794305300::1795346516::1::::<><><>0<>0<>3f7918bd1dcbc4ae4a3eb51a71db1813<>res://.godot/imported/GLB_Normal_08_10.png-2cde0147a1564b4b09ceb67a9d8cbbb5.ctex::
+GLB_Normal_09_12.png::CompressedTexture2D::1341224523269706348::1794305300::1795346516::1::::<><><>0<>0<>b6864c54f9aed334450808f2e3acb3d1<>res://.godot/imported/GLB_Normal_09_12.png-8760382478081d739805d714d4274a11.ctex::
+::res://assets/models/lantern/::1795342452
+Lantern.fbx::PackedScene::2666124268401960547::1795338687::1795342452::1::::<><><>0<>0<>aefefb51f6cc858426819d46872f860c<>res://.godot/imported/Lantern.fbx-0c88c9ebb6f11e17502bb54b8b0ebd03.scn::
+::res://assets/models/spiral_notebook/::1795345008
+::res://assets/models/spiral_notebook/source/::1795345078
+Notebook.glb::PackedScene::6583228596867721398::1786397370::1795345076::1::::<><><>0<>0<>4f6a56b3c3f3a6f379e495f60e80c7bc<>res://.godot/imported/Notebook.glb-cbaa8ae916cdf3d131e401b3ce967563.scn::uid://pq77bnlyokwh::::res://assets/models/spiral_notebook/source/Notebook_PTD-05-BackPrint-O.png<>uid://bsebkis4288if::::res://assets/models/spiral_notebook/source/Notebook_White Page.png<>uid://8yrtfrcssdq0::::res://assets/models/spiral_notebook/source/Notebook_Page-normal.jpg<>uid://oin3ft3cgejw::::res://assets/models/spiral_notebook/source/Notebook_PTD-03-FrontPrint-O.png
+Notebook_Page-normal.jpg::CompressedTexture2D::2366843314107788405::1795345069::1795345078::1::::<><><>0<>0<>60ba35e94aea0beb5d061dce10b96bca<>res://.godot/imported/Notebook_Page-normal.jpg-2774fc9b544c428758487ef3d65d9171.s3tc.ctex::
+Notebook_PTD-03-FrontPrint-O.png::CompressedTexture2D::999998449343372648::1795345069::1795345078::1::::<><><>0<>0<>07804d393631d26fa1f07632284cceec<>res://.godot/imported/Notebook_PTD-03-FrontPrint-O.png-dfebfba4a48ddb2ce22c5542fcdc7d23.s3tc.ctex::
+Notebook_PTD-05-BackPrint-O.png::CompressedTexture2D::1087862860947157547::1795345066::1795345078::1::::<><><>0<>0<>83edc732e7e030f69f1bb376617f96b9<>res://.godot/imported/Notebook_PTD-05-BackPrint-O.png-4413d0c31ce14ee3d3216baa2c4b868c.s3tc.ctex::
+Notebook_White Page.png::CompressedTexture2D::3658156404474062961::1795345068::1795345078::1::::<><><>0<>0<>2c1345f2def2170d2c35086b4a7955e4<>res://.godot/imported/Notebook_White Page.png-e028a571d82fc6789d3970e55b4feb6e.s3tc.ctex::
+::res://assets/models/spiral_notebook/textures/::1795345066
+Page-normal_2.jpeg::CompressedTexture2D::7583711391219690646::1786397370::1795345064::1::::<><><>0<>0<>13cd7e9169a96bdc6f37c3999f66e799<>res://.godot/imported/Page-normal_2.jpeg-efb965b5032d43951cd4760cf3286dc8.ctex::
+PTD-03-FrontPrint-O_3.png::CompressedTexture2D::2589102505348900076::1786397370::1795345066::1::::<><><>0<>0<>7a3674a4804f229ddcebb67582b8dbbb<>res://.godot/imported/PTD-03-FrontPrint-O_3.png-3a11ae5fa747e0b87e83d64f2cde6dc3.ctex::
+PTD-05-BackPrint-O_0.png::CompressedTexture2D::3391303978592497134::1786397370::1795345066::1::::<><><>0<>0<>33bbdc993c94d7425e85fd527785ecc6<>res://.godot/imported/PTD-05-BackPrint-O_0.png-e5106a0de67df6b1e9e64f1bcfe34482.ctex::
+White Page_1.png::CompressedTexture2D::5016360099929958249::1786397370::1795345064::1::::<><><>0<>0<>22a002e6b0d44f985968b22c0460274a<>res://.godot/imported/White Page_1.png-c929e8b01c9370aa4efcda9159c08cd3.ctex::
+::res://assets/models/vintage_superman_lunchbox/::1795342890
+::res://assets/models/vintage_superman_lunchbox/source/::1795342955
+LunchboxMorris.fbx::PackedScene::5583372109033415684::1718650740::1795342955::1::::<><><>0<>0<>c0d3954ccec8f99ed58b192975d7518e<>res://.godot/imported/LunchboxMorris.fbx-a68b099649bfa746c5e6dfeaf35ddef9.scn::
+::res://assets/models/vintage_superman_lunchbox/textures/::1795343537
+LunchboxMorris_Body_BaseColor.png::CompressedTexture2D::3474894209434771948::1718650740::1795342955::1::::<><><>0<>0<>3f35e67705e9ab9635fdd5ba09022581<>res://.godot/imported/LunchboxMorris_Body_BaseColor.png-febc895ef4955f92041eca1ea02fa0ec.ctex::
+LunchboxMorris_Body_Metallic.png::CompressedTexture2D::5275692610890723301::1718650740::1795342954::1::::<><><>0<>0<>11f7c30654a65de7d19ce3e8600f50a4<>res://.godot/imported/LunchboxMorris_Body_Metallic.png-cc27aa813d94c9e119d590a9a7289931.ctex::
+LunchboxMorris_Body_Normal.png::CompressedTexture2D::3143034920598874742::1718650740::1795343537::1::::<><><>0<>0<>96bc0d50893d84c817a95948b6a334b7<>res://.godot/imported/LunchboxMorris_Body_Normal.png-f9d4f8b981ceb971814c66721a39c608.ctex::
+LunchboxMorris_Body_Roughness.png::CompressedTexture2D::1915267834743805636::1718650740::1795342954::1::::<><><>0<>0<>edfb08d5397deec2ec663817775ed541<>res://.godot/imported/LunchboxMorris_Body_Roughness.png-a7bdf758d61b0c399c7f32fee996e22c.ctex::
+LunchboxMorris_Extras_BaseColor.png::CompressedTexture2D::8898339400610111538::1718650740::1795342953::1::::<><><>0<>0<>431494cb034e8369e2b2e79d3eeac5d3<>res://.godot/imported/LunchboxMorris_Extras_BaseColor.png-1cc06bb5182f8ffe8bcbabe2f8e9d162.ctex::
+LunchboxMorris_Extras_Metallic.png::CompressedTexture2D::6765914827422553413::1718650740::1795342953::1::::<><><>0<>0<>67caf2eb4a3bb4b96a41fc88d96c36a1<>res://.godot/imported/LunchboxMorris_Extras_Metallic.png-12ec8606b18850f53d198dc85732f759.ctex::
+LunchboxMorris_Extras_Normal.png::CompressedTexture2D::2245161499920152484::1718650740::1795343536::1::::<><><>0<>0<>19f423c2229044429b927defea926053<>res://.godot/imported/LunchboxMorris_Extras_Normal.png-f8493e77d87a11feba884f51750237f0.ctex::
+LunchboxMorris_Extras_Roughness.png::CompressedTexture2D::1128741084731337859::1718650740::1795342954::1::::<><><>0<>0<>543f9eb12992e320e62565d1fd90e943<>res://.godot/imported/LunchboxMorris_Extras_Roughness.png-c22f0c286f3e6ddab61b823e6c616f09.ctex::
+::res://scenes/::1795347329
+act1_carriage.tscn::PackedScene::-1::1795345860::0::1::::<><><>0<>0<><>::res://scripts/act1_carriage.gd<>res://scripts/keepsake.gd<>res://scenes/player.tscn<>res://assets/locked_chime.wav<>res://scenes/signal_bell.tscn<>res://scenes/rotatable_mirror.tscn<>res://scenes/bridge_gate.tscn<>res://assets/models/regional_train_coach.glb<>res://scripts/train_interior_dressing.gd
+act3_summit.tscn::PackedScene::-1::1795326783::0::1::::<><><>0<>0<><>::
+bounce_pad.tscn::PackedScene::-1::1795345860::0::1::::<><><>0<>0<><>::
+bridge_gate.tscn::PackedScene::-1::1795326040::0::1::::<><><>0<>0<><>::
+coach_task_interactable.tscn::PackedScene::-1::1795345860::0::1::::<><><>0<>0<><>::res://scripts/coach_task_interactable.gd
+ending_choice_ui.tscn::PackedScene::-1::1795341107::0::1::::<><><>0<>0<><>::
+game_ending.tscn::PackedScene::-1::1795342123::0::1::::<><><>0<>0<><>::
+industrial_lever_visual.tscn::PackedScene::-1::1795346644::0::1::::<><><>0<>0<><>::
+lantern_orb.tscn::PackedScene::-1::1795342642::0::1::::<><><>0<>0<><>::res://scripts/lantern_orb.gd<>res://scenes/lantern_visual.tscn
+lantern_visual.tscn::PackedScene::-1::1795342642::0::1::::<><><>0<>0<><>::
+logbook.tscn::PackedScene::-1::1795345860::0::1::::<><><>0<>0<><>::
+lunchbox_visual.tscn::PackedScene::-1::1795343052::0::1::::<><><>0<>0<><>::
+main.tscn::PackedScene::-1::1795349535::0::1::::<><><>0<>0<><>::res://scenes/player.tscn<>res://scenes/bounce_pad.tscn
+mission_coach.tscn::PackedScene::-1::1795333087::0::1::::<><><>0<>0<><>::
+notebook_visual.tscn::PackedScene::-1::1795345157::0::1::::<><><>0<>0<><>::
+player.tscn::PackedScene::-1::1795349040::0::1::::<><><>0<>0<><>::res://scripts/player_controller.gd
+rotatable_mirror.tscn::PackedScene::-1::1795345860::0::1::::<><><>0<>0<><>::
+signal_bell.tscn::PackedScene::-1::1795327414::0::1::::<><><>0<>0<><>::
+sleeper_coach_visuals.tscn::PackedScene::-1::1795335401::0::1::::<><><>0<>0<><>::
+::res://scripts/::1795349622
+act1_carriage.gd::GDScript::864136319788905782::1795342123::0::1::::<>Node3D<><>0<>0<><>::
+bounce_pad.gd::GDScript::8281387031998751673::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+bridge_gate.gd::GDScript::3505345268789478901::1795349621::0::1::::<>Node3D<><>0<>0<><>::
+coach_mission.gd::GDScript::3597260366475580355::1795348287::0::1::::<>Node3D<><>0<>0<><>::
+coach_task_interactable.gd::GDScript::3244768349579191592::1795349535::0::1::::CoachTaskInteractable<>Area3D<><>0<>0<><>::
+elevation_progress.gd::GDScript::4894074710309842849::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+ending_choice_ui.gd::GDScript::5934676276836657823::1795349548::0::1::::<>CanvasLayer<><>0<>0<><>::
+game_ending.gd::GDScript::1046993324243453431::1795342123::0::1::::<>Node<><>0<>0<><>::
+keepsake.gd::GDScript::7951927520826807748::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+lantern_orb.gd::GDScript::7689583962050995486::1795349621::0::1::::<>CharacterBody3D<><>0<>0<><>::
+lantern_visual.gd::GDScript::65707437083090146::1795342642::0::1::::<>Node3D<><>0<>0<><>::
+logbook.gd::GDScript::6726974084602419378::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+lunchbox_visual.gd::GDScript::2263796205125274268::1795343077::0::1::::<>Node3D<><>0<>0<><>::
+player_controller.gd::GDScript::4729284250849352825::1795350974::0::1::::<>CharacterBody3D<><>0<>0<><>::
+rotatable_mirror.gd::GDScript::600664848439457476::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+signal_bell.gd::GDScript::8442702432248730288::1795349621::0::1::::<>Area3D<><>0<>0<><>::
+train_ambience.gd::GDScript::8628286148586464752::1795344886::0::1::::<>Node<><>0<>0<><>::
+train_door_interactable.gd::GDScript::6884426468542468512::1795345860::0::1::::TrainDoorInteractable<>Area3D<><>0<>0<><>::
+train_interior_dressing.gd::GDScript::408636438800497758::1795338381::0::1::::<>Node3D<><>0<>0<><>::

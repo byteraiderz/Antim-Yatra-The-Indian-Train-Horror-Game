@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/indian_train_coach/Train_Prefab (1) Variant.fbx" id="1_indian_train"]
+[ext_resource type="Script" path="res://scripts/train_interior_dressing.gd" id="2_train_dressing"]
+
+[node name="SleeperCoachVisuals" type="Node3D"]
+
+[node name="IndianTrainInterior" parent="." instance=ExtResource("1_indian_train")]
+position = Vector3(0, 1, 0)
+scale = Vector3(1, 0.8, 0.68)
+
+[node name="TrainModelPreparation" type="Node3D" parent="."]
+script = ExtResource("2_train_dressing")
+coach_model_path = NodePath("../IndianTrainInterior")

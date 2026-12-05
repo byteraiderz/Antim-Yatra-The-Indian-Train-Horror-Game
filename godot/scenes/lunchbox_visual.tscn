@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/vintage_superman_lunchbox/source/LunchboxMorris.fbx" id="1_model"]
+[ext_resource type="Script" path="res://scripts/lunchbox_visual.gd" id="2_materials"]
+
+[node name="LunchboxVisual" type="Node3D"]
+script = ExtResource("2_materials")
+
+[node name="LunchboxMorris" parent="." instance=ExtResource("1_model")]
+position = Vector3(0, -0.16, 0)

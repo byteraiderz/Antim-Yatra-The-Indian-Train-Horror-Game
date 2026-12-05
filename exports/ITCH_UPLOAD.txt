@@ -1,0 +1,6 @@
+Haven Panipat — itch.io Web build
+
+Upload Haven-Panipat-itch-web.zip to an itch.io project configured as an HTML game.
+The ZIP is ready to upload: index.html and the Godot runtime/game files are at the archive root.
+Set the embedded game size to 1280 x 720 (or enable fullscreen).
+This export uses Godot 4.7.2 Compatibility renderer and the single-thread Web build.

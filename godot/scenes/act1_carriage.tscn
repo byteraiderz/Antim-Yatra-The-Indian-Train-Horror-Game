@@ -1,0 +1,390 @@
+[gd_scene load_steps=21 format=3]
+
+[ext_resource type="Script" path="res://scripts/act1_carriage.gd" id="1_act1"]
+[ext_resource type="Script" path="res://scripts/keepsake.gd" id="2_keepsake"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3_player"]
+[ext_resource type="AudioStreamWAV" path="res://assets/locked_chime.wav" id="4_chime"]
+[ext_resource type="PackedScene" path="res://scenes/signal_bell.tscn" id="5_bell"]
+[ext_resource type="PackedScene" path="res://scenes/rotatable_mirror.tscn" id="6_mirror"]
+[ext_resource type="PackedScene" path="res://scenes/bridge_gate.tscn" id="7_gate"]
+[ext_resource type="PackedScene" path="res://scenes/sleeper_coach_visuals.tscn" id="8_sleeper_coach"]
+[ext_resource type="PackedScene" path="res://scenes/mission_coach.tscn" id="9_mission_coach"]
+[ext_resource type="PackedScene" path="res://scenes/lantern_visual.tscn" id="10_lantern_visual"]
+[ext_resource type="PackedScene" path="res://scenes/lunchbox_visual.tscn" id="11_tiffin_visual"]
+[ext_resource type="PackedScene" path="res://scenes/notebook_visual.tscn" id="12_notebook_visual"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_unit"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_unit"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lantern"]
+radius = 0.38
+
+[sub_resource type="StandardMaterial3D" id="Material_floor"]
+albedo_color = Color(0.08, 0.13, 0.17, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="Material_wall"]
+albedo_color = Color(0.08, 0.20, 0.29, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Material_table"]
+albedo_color = Color(0.19, 0.105, 0.052, 1)
+metallic = 0.08
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Material_door"]
+albedo_color = Color(0.035, 0.16, 0.24, 1)
+roughness = 0.82
+
+[sub_resource type="Environment" id="Environment_carriage"]
+background_mode = 1
+background_color = Color(0.01, 0.018, 0.045, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.72, 0.68, 0.57, 1)
+ambient_light_energy = 0.62
+
+[node name="Act1Carriage" type="Node3D"]
+script = ExtResource("1_act1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_carriage")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-38, -24, 0)
+light_color = Color(0.72, 0.84, 1, 1)
+shadow_enabled = true
+light_energy = 0.48
+
+[node name="SleeperCoachVisuals" parent="." instance=ExtResource("8_sleeper_coach")]
+
+[node name="PowerCoach" parent="." instance=ExtResource("9_mission_coach")]
+position = Vector3(0, 0, -16)
+mission_kind = 0
+
+[node name="SignalCoach" parent="." instance=ExtResource("9_mission_coach")]
+position = Vector3(0, 0, -32)
+mission_kind = 1
+
+[node name="LuggageCoach" parent="." instance=ExtResource("9_mission_coach")]
+position = Vector3(0, 0, -48)
+mission_kind = 2
+
+[node name="BrakeCoach" parent="." instance=ExtResource("9_mission_coach")]
+position = Vector3(0, 0, -64)
+mission_kind = 3
+
+[node name="CarriageShell" type="StaticBody3D" parent="."]
+
+[node name="FloorCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(0, -0.175, 0)
+scale = Vector3(6, 0.35, 16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="FloorVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(0, -0.175, 0)
+scale = Vector3(6, 0.35, 16)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_floor")
+
+[node name="LeftWallCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(-2.0, 1.5, 0)
+scale = Vector3(0.3, 3, 16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="LeftWallVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(-2.0, 1.5, 0)
+scale = Vector3(0.3, 3, 16)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RightWallCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(2.0, 1.5, 0)
+scale = Vector3(0.3, 3, 16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RightWallVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(2.0, 1.5, 0)
+scale = Vector3(0.3, 3, 16)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RearWallCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(0, 1.5, 7.85)
+scale = Vector3(6, 3, 0.3)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RearWallVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(0, 1.5, 7.85)
+scale = Vector3(6, 3, 0.3)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="FrontWallLeftCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(-2, 1.5, -7.85)
+scale = Vector3(2, 3, 0.3)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="FrontWallLeftVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(-2, 1.5, -7.85)
+scale = Vector3(2, 3, 0.3)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="FrontWallRightCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(2, 1.5, -7.85)
+scale = Vector3(2, 3, 0.3)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="FrontWallRightVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(2, 1.5, -7.85)
+scale = Vector3(2, 3, 0.3)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="FrontHeaderCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(0, 2.75, -7.85)
+scale = Vector3(2, 0.5, 0.3)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="FrontHeaderVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(0, 2.75, -7.85)
+scale = Vector3(2, 0.5, 0.3)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RoofLeftCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(-2.05, 3.15, 0)
+scale = Vector3(1.9, 0.2, 16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RoofLeftVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(-2.05, 3.15, 0)
+scale = Vector3(1.9, 0.2, 16)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RoofRightCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(2.05, 3.15, 0)
+scale = Vector3(1.9, 0.2, 16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RoofRightVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(2.05, 3.15, 0)
+scale = Vector3(1.9, 0.2, 16)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RoofFrontCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(0, 3.15, -7.15)
+scale = Vector3(1.9, 0.2, 1.7)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RoofFrontVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(0, 3.15, -7.15)
+scale = Vector3(1.9, 0.2, 1.7)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RoofRearCollision" type="CollisionShape3D" parent="CarriageShell"]
+position = Vector3(0, 3.15, 1.65)
+scale = Vector3(1.9, 0.2, 12.7)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="RoofRearVisual" type="MeshInstance3D" parent="CarriageShell"]
+visible = false
+position = Vector3(0, 3.15, 1.65)
+scale = Vector3(1.9, 0.2, 12.7)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="RoofHatch" type="Node3D" parent="."]
+
+[node name="DoorBlocker" type="StaticBody3D" parent="RoofHatch"]
+position = Vector3(0, 3.15, -5.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RoofHatch/DoorBlocker"]
+scale = Vector3(1.8, 0.16, 1.6)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="HatchLid" type="Node3D" parent="RoofHatch"]
+position = Vector3(0, 3.02, -4.7)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RoofHatch/HatchLid"]
+position = Vector3(0, 0, -0.8)
+scale = Vector3(1.8, 0.12, 1.6)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_door")
+
+[node name="NotebookTable" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.5, 0.3)
+scale = Vector3(0.4, 0.08, 0.6)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_table")
+
+[node name="LanternTable" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.5, -2.6)
+scale = Vector3(0.4, 0.08, 0.6)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_table")
+
+[node name="TiffinBox" type="Area3D" parent="." groups=["interactable", "act1_keepsakes"]]
+collision_layer = 2
+position = Vector3(1.65, 0.5, 3.4)
+script = ExtResource("2_keepsake")
+keepsake_id = &"tiffin_box"
+display_name = "Tiffin Box"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TiffinBox"]
+position = Vector3(0, -0.08, 0)
+scale = Vector3(0.18, 0.24, 0.16)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="Visual" parent="TiffinBox" instance=ExtResource("11_tiffin_visual")]
+rotation_degrees = Vector3(0, -90, 0)
+scale = Vector3(1.25, 1.25, 1.25)
+
+[node name="NotebookPage" type="Area3D" parent="." groups=["interactable", "act1_keepsakes"]]
+collision_layer = 2
+position = Vector3(0, 0.55, 0.3)
+script = ExtResource("2_keepsake")
+keepsake_id = &"notebook_page"
+display_name = "Notebook Page"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NotebookPage"]
+position = Vector3(0, 0.015, 0)
+scale = Vector3(0.17, 0.06, 0.23)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="Visual" parent="NotebookPage" instance=ExtResource("12_notebook_visual")]
+
+[node name="PocketLantern" type="Area3D" parent="." groups=["interactable", "act1_keepsakes"]]
+collision_layer = 2
+position = Vector3(0, 0.79, -2.6)
+script = ExtResource("2_keepsake")
+keepsake_id = &"pocket_lantern"
+display_name = "Pocket Lantern"
+is_pickup = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PocketLantern"]
+shape = SubResource("SphereShape3D_lantern")
+
+[node name="Visual" parent="PocketLantern" instance=ExtResource("10_lantern_visual")]
+position = Vector3(0, -0.05, 0)
+scale = Vector3(1.15, 1.15, 1.15)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="PocketLantern"]
+position = Vector3(0, 0, 0)
+color = Color(1, 0.55, 0.16, 1)
+light_energy = 0.8
+omni_range = 3.0
+
+[node name="SeatMarker" type="Marker3D" parent="."]
+position = Vector3(0, 0, 5.0)
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector3(0, 0, 5.0)
+
+[node name="ExitTrigger" type="Area3D" parent="."]
+position = Vector3(0, 0, -6.9)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ExitTrigger"]
+position = Vector3(0, 1.25, 0)
+scale = Vector3(5.4, 2.5, 0.6)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="ExitDoorBlocker" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.25, -7.85)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ExitDoorBlocker"]
+scale = Vector3(2, 2.5, 0.3)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="ExitDoorVisual" type="Node3D" parent="."]
+position = Vector3(0, 1.25, -7.85)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ExitDoorVisual"]
+scale = Vector3(2, 2.5, 0.3)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_door")
+
+[node name="LockedChime" type="AudioStreamPlayer3D" parent="."]
+position = Vector3(0, 1, -6.9)
+stream = ExtResource("4_chime")
+volume_db = -3.0
+max_distance = 18.0
+unit_size = 4.0
+[node name="BridgeWalkway" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BridgeWalkway"]
+position = Vector3(0, -0.175, -78)
+scale = Vector3(4.5, 0.35, 12)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="BridgeWalkway"]
+position = Vector3(0, -0.175, -78)
+scale = Vector3(4.5, 0.35, 12)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_floor")
+
+[node name="BridgeRailLeft" type="StaticBody3D" parent="."]
+position = Vector3(-2.15, 0.6, -78)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BridgeRailLeft"]
+scale = Vector3(0.16, 1.2, 12)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="BridgeRailLeft"]
+scale = Vector3(0.16, 1.2, 12)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="BridgeRailRight" type="StaticBody3D" parent="."]
+position = Vector3(2.15, 0.6, -78)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BridgeRailRight"]
+scale = Vector3(0.16, 1.2, 12)
+shape = SubResource("BoxShape3D_unit")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="BridgeRailRight"]
+scale = Vector3(0.16, 1.2, 12)
+mesh = SubResource("BoxMesh_unit")
+surface_material_override/0 = SubResource("Material_wall")
+
+[node name="signal_bell_1" parent="." instance=ExtResource("5_bell")]
+position = Vector3(-1.3, 1.9, -77.5)
+memory_index = 1
+
+[node name="signal_bell_2" parent="." instance=ExtResource("5_bell")]
+position = Vector3(0, 2.45, -78.2)
+memory_index = 2
+
+[node name="signal_bell_3" parent="." instance=ExtResource("5_bell")]
+position = Vector3(1.3, 1.9, -77.5)
+memory_index = 3
+
+[node name="rotatable_mirror" parent="." instance=ExtResource("6_mirror")]
+position = Vector3(-1.55, 1.15, -74.4)
+
+[node name="bridge_gate" parent="." instance=ExtResource("7_gate")]
+position = Vector3(0, 0, -83.2)
+
+[node name="GateExitTrigger" type="Area3D" parent="."]
+position = Vector3(0, 0, -72.8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GateExitTrigger"]
+position = Vector3(0, 1.25, 0)
+scale = Vector3(4.5, 2.5, 0.6)
+shape = SubResource("BoxShape3D_unit")

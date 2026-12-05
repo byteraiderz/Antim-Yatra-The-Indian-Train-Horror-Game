@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/logbook.gd" id="1_logbook"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_logbook"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_logbook"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="Material_logbook"]
+albedo_color = Color(0.58, 0.27, 0.12, 1)
+roughness = 0.78
+
+[node name="Logbook" type="Area3D" groups=["interactable", "act3_logbook"]]
+collision_layer = 2
+script = ExtResource("1_logbook")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+scale = Vector3(1.15, 0.3, 0.82)
+shape = SubResource("BoxShape3D_logbook")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+scale = Vector3(0.92, 0.09, 0.7)
+mesh = SubResource("BoxMesh_logbook")
+surface_material_override/0 = SubResource("Material_logbook")

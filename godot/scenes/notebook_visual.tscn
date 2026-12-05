@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/spiral_notebook/source/Notebook.glb" id="1_model"]
+
+[node name="NotebookVisual" type="Node3D"]
+
+[node name="Notebook" parent="." instance=ExtResource("1_model")]
+rotation_degrees = Vector3(90, 0, 0)
+scale = Vector3(1.8, 1.8, 1.8)

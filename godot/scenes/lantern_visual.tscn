@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/lantern/Lantern.fbx" id="1_lantern_model"]
+[ext_resource type="Script" path="res://scripts/lantern_visual.gd" id="2_lantern_style"]
+
+[node name="LanternVisual" type="Node3D"]
+script = ExtResource("2_lantern_style")
+
+[node name="ImportedLantern" parent="." instance=ExtResource("1_lantern_model")]
+position = Vector3(0, -0.2, 0)

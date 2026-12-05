@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/rotatable_mirror.gd" id="1_mirror"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mirror"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mirror"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="Material_mirror"]
+albedo_color = Color(0.32, 0.62, 0.78, 1)
+metallic = 0.86
+roughness = 0.14
+
+[node name="rotatable_mirror" type="Area3D" groups=["interactable"]]
+collision_layer = 2
+script = ExtResource("1_mirror")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.0, 0)
+scale = Vector3(1.2, 1.6, 0.5)
+shape = SubResource("BoxShape3D_mirror")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="MirrorPanel" type="MeshInstance3D" parent="VisualRoot"]
+scale = Vector3(0.82, 1.24, 0.08)
+mesh = SubResource("BoxMesh_mirror")
+surface_material_override/0 = SubResource("Material_mirror")

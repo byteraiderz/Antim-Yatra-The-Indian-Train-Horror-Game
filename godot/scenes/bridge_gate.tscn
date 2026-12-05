@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/bridge_gate.gd" id="1_gate"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gate"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gate"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="Material_gate"]
+albedo_color = Color(0.22, 0.28, 0.33, 1)
+metallic = 0.38
+roughness = 0.62
+
+[node name="bridge_gate" type="Node3D"]
+script = ExtResource("1_gate")
+
+[node name="GateBlocker" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GateBlocker"]
+position = Vector3(0, 1.5, 0)
+scale = Vector3(4.1, 3.0, 0.35)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="GatePanel" type="Node3D" parent="."]
+position = Vector3(0, 1.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GatePanel"]
+scale = Vector3(4.1, 3.0, 0.35)
+mesh = SubResource("BoxMesh_gate")
+surface_material_override/0 = SubResource("Material_gate")
